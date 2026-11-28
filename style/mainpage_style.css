@@ -223,25 +223,23 @@ h3 hr {
     display: grid;
     grid-template-columns: 1fr 4fr 1fr 4fr 1fr;
     grid-template-areas: 
-    ". he he ." 
-    ". se . na ." 
-    ". na . se ."
-    "fo fo fo fo";
+        ". he he he ."
+        ". se . na ."
+        "fo fo fo fo fo";
     gap: 20px;
 }
 
-.wrapperhobby.section {
+.wrapperhobby .section {
     grid-area: se;
-    color: #DE7D00;
-    background-color: #6bde00;
+    text-align: center;
+    color: chartreuse;
 }
 
-.wrapperhobby.nav {
+.wrapperhobby .nav {
     grid-area: na;
-    color: #6bde00;
-    background-color: #de4300;
+    text-align: center;
+    color: blue;
 }
-
 .card {
     grid-area: car;
 }
