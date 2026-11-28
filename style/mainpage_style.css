@@ -219,14 +219,18 @@ h3 hr {
     "fo fo fo fo";
     gap: 20px;
 }
+
+/* wrapper 1 (texte image) */
+
 .wrapperhobby {
     display: grid;
-    grid-template-columns: 1fr 4fr 1fr 4fr 1fr;
+    grid-template-columns: 0.05fr 4fr 0.5fr 4fr 0.05fr;
     grid-template-areas: 
-        ". he he he ."
         ". se . na ."
         "fo fo fo fo fo";
     gap: 20px;
+    align-content: start;
+    margin-bottom: 100;
 }
 
 .wrapperhobby .section {
@@ -240,6 +244,49 @@ h3 hr {
     text-align: center;
     color: blue;
 }
+
+.wrapperhobby .footer {
+    grid-area: fo;
+    text-align: center;
+    color: chartreuse;
+}
+
+/* wrapper 2 (image texte) */
+
+.wrapperhobby2 {
+    display: grid;
+    grid-template-columns: 0.05fr 4fr 0.5fr 4fr 0.05fr;
+    grid-template-areas: 
+        ". na . se ."
+        "fo fo fo fo fo";
+    gap: 20px;
+    align-content: start;
+}
+
+.wrapperhobby2 .section {
+    grid-area: se;
+    text-align: center;
+    color: chartreuse;
+}
+
+.wrapperhobby2 .nav {
+    grid-area: na;
+    text-align: center;
+    color: blue;
+}
+
+.wrapperhobby2 .footer {
+    grid-area: fo;
+    text-align: center;
+    color: chartreuse;
+}
+
+
+
+
+
+
+
 .card {
     grid-area: car;
 }
