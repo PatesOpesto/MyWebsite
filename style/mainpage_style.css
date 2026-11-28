@@ -221,14 +221,25 @@ h3 hr {
 }
 .wrapperhobby {
     display: grid;
-    grid-template-columns: 1fr 4fr 4fr 1fr;
+    grid-template-columns: 1fr 4fr 1fr 4fr 1fr;
     grid-template-areas: 
     ". he he ." 
-    ". co co ." 
-    ". co co ." 
+    ". se . na ." 
+    ". na . se ."
     "fo fo fo fo";
     gap: 20px;
-    color: blueviolet;
+}
+
+.wrapperhobby.section {
+    grid-area: se;
+    color: #DE7D00;
+    background-color: #6bde00;
+}
+
+.wrapperhobby.nav {
+    grid-area: na;
+    color: #6bde00;
+    background-color: #de4300;
 }
 
 .card {
