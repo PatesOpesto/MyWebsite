@@ -171,7 +171,7 @@ h3 span {
 h3 hr {
     flex: 1;
     border: 0;
-    border-top: 1px solid #393630;
+    border-top: 1px solid #494949;
 }
 
 
@@ -228,7 +228,7 @@ h3 hr {
         ". se . na ."
         "fo fo fo fo fo";
     gap: 20px;
-    align-content: start;
+    align-content: center;
     margin-bottom: 100;
 }
 
@@ -248,6 +248,10 @@ h3 hr {
     text-align: center;
 }
 
+.wrapperhobby p strong {
+    color: #f39822;
+}
+
 /* wrapper 2 (image texte) */
 
 .wrapperhobby2 {
@@ -257,7 +261,7 @@ h3 hr {
         ". na . se ."
         "fo fo fo fo fo";
     gap: 20px;
-    align-content: start;
+    align-content: center;
 }
 
 
@@ -331,4 +335,146 @@ table {
 td {
     text-align: center;
     vertical-align: middle;
+}
+
+
+
+
+/* carte d'identité sur  la page 1 */
+.cardprofil {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    border: 1px solid #494949;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cardprofil .photo {
+    flex: 0 0 150px;
+}
+
+.cardprofil .photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 1px solid #494949;
+}
+
+.cardprofil .contenu {
+    flex: 1;
+    text-align: left;
+}
+
+.cardprofil .nom {
+    margin: 0 0 1rem 0;
+    font-size: 2rem;
+    font-weight: 1000;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+}
+
+.cardprofil .infos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: "Space Mono", monospace;
+}
+
+.cardprofil .infos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.6rem;
+}
+
+.cardprofil .infos li:last-child {
+    margin-bottom: 0;
+}
+
+.cardprofil .infos li::before {
+    content: ">";
+    color: #DE7D00;
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+
+
+
+/* ___________________________________ frise __________________________________________ */
+.laFrise {
+    margin: 2rem 0;
+}
+
+.laFrise .date {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8rem;
+    padding-bottom: 2.5rem;
+}
+
+.laFrise .date:last-child {
+    padding-bottom: 0;
+}
+
+/* le trai de mort */
+.laFrise .date:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: -12px;
+    left: calc(110px + 1.8rem + 8.5px);
+    width: 3px;
+    background-color: #DE7D00;
+}
+
+.laFrise .annee {
+    width: 110px;
+    flex-shrink: 0;
+    text-align: right;
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    color: #ffffff;
+    padding-top: 1px;
+}
+
+.laFrise .point {
+    position: relative;
+    z-index: 1;
+    width: 14px;
+    height: 14px;
+    margin-top: 3px;
+    border-radius: 50%;
+    background-color: #181513;
+    border: 3px solid #DE7D00;
+    flex-shrink: 0;
+}
+
+
+
+
+.laFrise .content {
+    flex: 1;
+    text-align: left;
+}
+
+.laFrise .content h4 {
+    margin: 0 0 0.35rem 0;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+}
+
+
+.laFrise .content p {
+    margin: 0;
+    color: #747474;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.45;
 }
