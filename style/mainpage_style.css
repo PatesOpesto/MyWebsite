@@ -125,6 +125,10 @@ body {
     color: #DE7D00;
 }
 
+.inter {
+    font-family: 'Inter', sans-serif;
+}
+
 
 /* Style "Sombre" du site */
 
@@ -237,19 +241,16 @@ h3 hr {
     grid-area: se;
     text-align: center;
     align-items: center;
-    color: chartreuse;
 }
 
 .wrapperhobby .nav {
     grid-area: na;
     text-align: center;
-    color: blue;
 }
 
 .wrapperhobby .footer {
     grid-area: fo;
     text-align: center;
-    color: chartreuse;
 }
 
 /* wrapper 2 (image texte) */
@@ -267,26 +268,17 @@ h3 hr {
 .wrapperhobby2 .section {
     grid-area: se;
     text-align: center;
-    color: chartreuse;
 }
 
 .wrapperhobby2 .nav {
     grid-area: na;
     text-align: center;
-    color: blue;
 }
 
 .wrapperhobby2 .footer {
     grid-area: fo;
     text-align: center;
-    color: chartreuse;
 }
-
-
-
-
-
-
 
 .card {
     grid-area: car;
