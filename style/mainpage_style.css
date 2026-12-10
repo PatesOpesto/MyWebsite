@@ -3,14 +3,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap');
 
 
-@font-face {
-    font-family: "Mono";
-    src: url("../fonts/SpaceMono-Regular") format("truetype");
-    font-weight: 100 900;
-    font-style: normal;
-}
-
-
 /* Style pour les boutons du menu */
 
 
@@ -106,13 +98,7 @@ body {
     font-size: 5rem;
     letter-spacing: -0.055em;
     word-spacing: 0.05em;
-}
-
-.titre2 {
-    font-weight: 600;
-    font-size: 3rem;
-    letter-spacing: -0.055em;
-    word-spacing: 0.05em;
+    color: #ffffff;
 }
 
 .space {
@@ -129,7 +115,7 @@ body {
 
 body {
     background-color: #181513;
-    color: #ffffff;
+    color: #c4c0b5;
 }
 
 
@@ -248,10 +234,6 @@ h3 hr {
     text-align: center;
 }
 
-.wrapperhobby p strong {
-    color: #f39822;
-}
-
 /* wrapper 2 (image texte) */
 
 .wrapperhobby2 {
@@ -268,6 +250,7 @@ h3 hr {
 .wrapperhobby2 .section {
     grid-area: se;
     text-align: center;
+    align-items: center;
 }
 
 .wrapperhobby2 .nav {
@@ -278,14 +261,6 @@ h3 hr {
 .wrapperhobby2 .footer {
     grid-area: fo;
     text-align: center;
-}
-
-.card {
-    grid-area: car;
-}
-
-.card2 {
-    grid-area: car2;
 }
 
 .header {
@@ -318,23 +293,12 @@ html {
     border: 1px solid #494949;
     border-radius: 12px;
     padding: 1.5rem;
-    color: #ffffff;
+    color: #c4c0b5;
     margin-bottom: 1rem;
 }
 
-.card.a {
-    font-family: "Space Mono", monospace;
-}
-
-table {
-    margin: 0 auto;
-    width: 70%;
-    table-layout: fixed;
-}
-
-td {
-    text-align: center;
-    vertical-align: middle;
+.card h1 {
+    color: #ffffff;
 }
 
 
@@ -388,6 +352,7 @@ td {
     align-items: center;
     gap: 10px;
     margin-bottom: 0.6rem;
+    color: #c4c0b5;
 }
 
 .cardprofil .infos li:last-child {
@@ -438,10 +403,6 @@ td {
     width: 110px;
     flex-shrink: 0;
     text-align: right;
-    font-family: "Space Mono", monospace;
-    font-weight: 700;
-    color: #ffffff;
-    padding-top: 1px;
 }
 
 .laFrise .point {
@@ -457,7 +418,14 @@ td {
 }
 
 
+.laFrise .annee {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    color: #ffffff;
+    padding-top: 1px;
 
+
+}
 
 .laFrise .content {
     flex: 1;
@@ -466,7 +434,7 @@ td {
 
 .laFrise .content h4 {
     margin: 0 0 0.35rem 0;
-    color: #ffffff;
+    color: #c4c0b5;
     font-family: 'Inter', sans-serif;
     font-size: 1.05rem;
 }
@@ -477,4 +445,123 @@ td {
     color: #747474;
     font-family: 'Inter', sans-serif;
     line-height: 1.45;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Career Goals */
+.valGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0 2rem 0;
+}
+
+.valCard {
+    border: 1px solid #38322c;
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.valCard h4 {
+    margin: 0 0 1rem 0;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.valCard ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.valCard li {
+    margin-bottom: 0.75rem;
+    color: #c4c0b5;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+}
+
+.valCard li:last-child {
+    margin-bottom: 0;
+}
+
+.valCard li strong {
+    color: #c4c0b5;
+    font-weight: 700;
+}
+
+
+@media (max-width: 750px) {
+    .wrapper,
+    .wrapperlink {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "he"
+            "co"
+            "fo";
+        padding: 0 0.75rem;
+    }
+
+    .titre {
+        font-size: 2.8rem;
+    }
+    .cardprofil {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: flex-start;
+    }
+
+    .cardprofil .photo {
+        flex: none;
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .wrapperhobby,
+    .wrapperhobby2 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "se"
+            "na"
+            "fo";
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+
+    .wrapperhobby .nav img,
+    .wrapperhobby2 .nav img {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+
+
+
+
+    .valGrid {
+        grid-template-columns: 1fr;
+}
 }
