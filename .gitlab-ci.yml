@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 pages:
   stage: deploy
   script:
@@ -9,3 +10,15 @@ pages:
       - public
   rules:
     - if: '$CI_COMMIT_BRANCH == "main"'
+=======
+# The Docker image that will be used to build your app
+image: alpine:latest
+create-pages:
+  pages:
+    # The folder that contains the files to be exposed at the Page URL
+    publish: public
+  rules:
+    # This ensures that only pushes to the default branch will trigger
+    # a pages deploy
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
+>>>>>>> db376c73a03c3f6217150b18c44ac7462f6926ba
