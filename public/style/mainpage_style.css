@@ -1,0 +1,567 @@
+/*Déclaration des polices */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap');
+
+
+/* Style pour les boutons du menu */
+
+
+/* Pour le primary */
+
+a.primary {
+    border: 1px solid #DE7D00;
+    color: #DE7D00;
+    border-radius: 999px;
+    padding: .7rem 1.3rem;
+    font-size: .86rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background .16s, color .16s, border-color .16s;
+    display: inline-block;
+    border-color: #DE7D00;
+    color: #DE7D00;
+    font-family: "Space Mono", monospace;
+}
+
+a.primary:hover {
+    background: #DE7D00;
+    color: #000000;
+    border-color: #DE7D00;
+}
+
+a.primary:active {
+    background: #DE7D00;
+    border-color: #DE7D00;
+}
+
+
+/* Style pour les boutons du menu */
+
+
+/* Pour les second */
+
+a.second {
+    border: 1px solid #DE7D00;
+    color: #DE7D00;
+    border-radius: 999px;
+    padding: .7rem 1.3rem;
+    font-size: .86rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background .16s, color .16s, border-color .16s;
+    display: inline-block;
+    border-color: #494949;
+    color: #ffffff;
+    font-family: "Space Mono", monospace;
+}
+
+a.second:hover {
+    background: #ffffff;
+    color: #000000;
+    border-color: #494949;
+}
+
+a.second:active {
+    background: #DE7D00;
+    border-color: #DE7D00;
+}
+
+
+/* Pour les third */
+
+a.third {
+    text-decoration: none;
+    color: #494949;
+    font-family: "Space Mono", monospace;
+}
+
+a.third:hover {
+    text-decoration: underline;
+    color: #DE7D00;
+}
+
+
+/* Polices de caractere ett */
+
+
+/*
+body {
+    font-family: 'Space Mono', monospace;
+}*/
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.titre {
+    font-weight: 900;
+    font-size: 5rem;
+    letter-spacing: -0.055em;
+    word-spacing: 0.05em;
+    color: #ffffff;
+}
+
+.space {
+    font-family: "Space Mono", monospace;
+    color: #DE7D00;
+}
+
+.inter {
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* Style "Sombre" du site */
+
+body {
+    background-color: #181513;
+    color: #c4c0b5;
+}
+
+
+/* Pour le ptit truc en orange et plus */
+
+.orange {
+    color: #DE7D00;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #494949;
+}
+
+
+/* Lignes horizontales */
+
+h3 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #c4c0b5;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+h4 {
+    color: #494949;
+}
+
+h4:hover {
+    color: #DE7D00;
+}
+
+h3 span {
+    color: #DE7D00;
+}
+
+h3 hr {
+    flex: 1;
+    border: 0;
+    border-top: 1px solid #494949;
+}
+
+
+/* Surlignage orange stylé */
+
+::selection {
+    background: #DE7D00;
+    color: #1a1a1a;
+}
+
+::-moz-selection {
+    background: #DE7D00;
+    color: #1a1a1a;
+}
+
+
+/* Espaces ett */
+
+.space {
+    margin-top: 80px;
+}
+
+
+/* wrapper header aside footer nav */
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 4fr 4fr 1fr;
+    grid-template-areas: 
+    ". he he ." 
+    ". co co ." 
+    ". co co ." 
+    "fo fo fo fo";
+    gap: 20px;
+}
+
+.wrapperlink {
+    display: grid;
+    grid-template-columns: 1fr 4fr 4fr 1fr;
+    grid-template-areas: 
+    ". he he ." 
+    ". co co ." 
+    ". co co ." 
+    "fo fo fo fo";
+    gap: 20px;
+}
+
+/* wrapper 1 (texte image) */
+
+.wrapperhobby {
+    display: grid;
+    grid-template-columns: 0.05fr 4fr 0.5fr 4fr 0.05fr;
+    grid-template-areas: 
+        ". se . na ."
+        "fo fo fo fo fo";
+    gap: 20px;
+    align-content: center;
+    margin-bottom: 100;
+}
+
+.wrapperhobby .section {
+    grid-area: se;
+    text-align: center;
+    align-items: center;
+}
+
+.wrapperhobby .nav {
+    grid-area: na;
+    text-align: center;
+}
+
+.wrapperhobby .footer {
+    grid-area: fo;
+    text-align: center;
+}
+
+/* wrapper 2 (image texte) */
+
+.wrapperhobby2 {
+    display: grid;
+    grid-template-columns: 0.05fr 4fr 0.5fr 4fr 0.05fr;
+    grid-template-areas: 
+        ". na . se ."
+        "fo fo fo fo fo";
+    gap: 20px;
+    align-content: center;
+}
+
+
+.wrapperhobby2 .section {
+    grid-area: se;
+    text-align: center;
+    align-items: center;
+}
+
+.wrapperhobby2 .nav {
+    grid-area: na;
+    text-align: center;
+}
+
+.wrapperhobby2 .footer {
+    grid-area: fo;
+    text-align: center;
+}
+
+.header {
+    grid-area: he;
+}
+
+.content {
+    grid-area: co;
+}
+
+.footer {
+    text-align: center;
+    grid-area: fo;
+    margin-top: 50px;
+    margin-bottom: 0px;
+    align-content: center;
+}
+
+
+/* pour le bouton footer */
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* ========================= Pour link ======================= */
+
+.card {
+    border: 1px solid #494949;
+    border-radius: 12px;
+    padding: 1.5rem;
+    color: #c4c0b5;
+    margin-bottom: 1rem;
+}
+
+.card h1 {
+    color: #ffffff;
+}
+
+
+
+
+/* carte d'identité sur  la page 1 */
+.cardprofil {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    border: 1px solid #494949;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.cardprofil .photo {
+    flex: 0 0 150px;
+}
+
+.cardprofil .photo img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border: 1px solid #494949;
+}
+
+.cardprofil .contenu {
+    flex: 1;
+    text-align: left;
+}
+
+.cardprofil .nom {
+    margin: 0 0 1rem 0;
+    font-size: 2rem;
+    font-weight: 1000;
+    letter-spacing: -0.03em;
+    color: #ffffff;
+}
+
+.cardprofil .infos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-family: "Space Mono", monospace;
+}
+
+.cardprofil .infos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 0.6rem;
+    color: #c4c0b5;
+}
+
+.cardprofil .infos li:last-child {
+    margin-bottom: 0;
+}
+
+.cardprofil .infos li::before {
+    content: ">";
+    color: #DE7D00;
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+
+
+
+/* ___________________________________ frise __________________________________________ */
+.laFrise {
+    margin: 2rem 0;
+}
+
+.laFrise .date {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 1.8rem;
+    padding-bottom: 2.5rem;
+}
+
+.laFrise .date:last-child {
+    padding-bottom: 0;
+}
+
+/* le trai de mort */
+.laFrise .date:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    top: 12px;
+    bottom: -12px;
+    left: calc(110px + 1.8rem + 8.5px);
+    width: 3px;
+    background-color: #DE7D00;
+}
+
+.laFrise .annee {
+    width: 110px;
+    flex-shrink: 0;
+    text-align: right;
+}
+
+.laFrise .point {
+    position: relative;
+    z-index: 1;
+    width: 14px;
+    height: 14px;
+    margin-top: 3px;
+    border-radius: 50%;
+    background-color: #181513;
+    border: 3px solid #DE7D00;
+    flex-shrink: 0;
+}
+
+
+.laFrise .annee {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    color: #ffffff;
+    padding-top: 1px;
+
+
+}
+
+.laFrise .content {
+    flex: 1;
+    text-align: left;
+}
+
+.laFrise .content h4 {
+    margin: 0 0 0.35rem 0;
+    color: #c4c0b5;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.05rem;
+}
+
+
+.laFrise .content p {
+    margin: 0;
+    color: #747474;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.45;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Career Goals */
+.valGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin: 1.5rem 0 2rem 0;
+}
+
+.valCard {
+    border: 1px solid #38322c;
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.valCard h4 {
+    margin: 0 0 1rem 0;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.valCard ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.valCard li {
+    margin-bottom: 0.75rem;
+    color: #c4c0b5;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+}
+
+.valCard li:last-child {
+    margin-bottom: 0;
+}
+
+.valCard li strong {
+    color: #c4c0b5;
+    font-weight: 700;
+}
+
+
+@media (max-width: 750px) {
+    .wrapper,
+    .wrapperlink {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "he"
+            "co"
+            "fo";
+        padding: 0 0.75rem;
+    }
+
+    .titre {
+        font-size: 2.8rem;
+    }
+    .cardprofil {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: flex-start;
+    }
+
+    .cardprofil .photo {
+        flex: none;
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .wrapperhobby,
+    .wrapperhobby2 {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "se"
+            "na"
+            "fo";
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+
+
+    .wrapperhobby .nav img,
+    .wrapperhobby2 .nav img {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+    }
+
+
+
+
+
+    .valGrid {
+        grid-template-columns: 1fr;
+}
+}
